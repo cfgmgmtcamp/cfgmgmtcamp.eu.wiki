@@ -1,3 +1,8 @@
-- Posts
+## Content Types ##
+
+
+- [Talk](Talk)
 - [Speaker](Speaker)
-- Talk
+- [Fringe](Fringe)
+- [Sponsor](Sponsor)
+- Posts
