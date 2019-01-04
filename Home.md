@@ -67,6 +67,7 @@ The structure shows the following different content types:
 - sponsors : this contains the sponsor data
 
 The ```public/``` and the ```resource/``` folders is where HugoCMS outputs the website pages.  
-The ``public/``` folder contain html, image and other output data, if you use the Makefile, it will compress all pages using gzip.  
-The ```resources/``` folder contains the data HugoCMS uses as resources to generate output from
+
+- The ```public/``` folder contain html, image and other output data, if you use the Makefile, it will compress all pages using gzip.
+- The ```resources/``` folder contains the data HugoCMS uses as resources to generate output from.
 
