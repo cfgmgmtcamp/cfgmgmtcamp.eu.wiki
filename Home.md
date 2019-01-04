@@ -18,7 +18,7 @@ The Makefile build and serves the website.
 - ```make draft``` : builds the website including any draft, archived or future posts
 
 
-### Structure ###
+## Structure ##
 
 ```bash
 ├── assets
@@ -70,4 +70,17 @@ The ```public/``` and the ```resource/``` folders is where HugoCMS outputs the w
 
 - The ```public/``` folder contain html, image and other output data, if you use the Makefile, it will compress all pages using gzip.
 - The ```resources/``` folder contains the data HugoCMS uses as resources to generate output from.
+
+## Content ##
+
+There are 2 basic ways to create content :
+
+- your favourite text editor
+- using Hugo CMS : ```hugo new <filename>```
+
+The Hugo CMS command creates the metadata structure in the file you specify for you.  
+Because we're all YAML engineer, the default metadata structure is in YAML, however TOML and JSON are also supported.  
+
+Each of the content types will have a specific wiki page with more information and the metadata content.  
+Please use the sidebar to navigate to the right content specific page.  
 
