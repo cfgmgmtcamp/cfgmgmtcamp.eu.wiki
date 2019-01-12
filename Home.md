@@ -23,6 +23,7 @@ The Makefile build and serves the website.
 ```bash
 ├── assets
 │   └── images
+│       └── speakers
 │       └── sponsors
 ├── config.toml
 ├── content
