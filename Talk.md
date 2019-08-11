@@ -1,6 +1,6 @@
 ## Talk ##
 
-We use the ```schedule/<day>/``` folder to create talk pages.  
+We use the ```content/<eventcode>/schedule/<day>/``` folder to create talk pages.  
 The __<day>__ refers to the day the talk is scheduled.  
 
 The page has the following metadata
@@ -20,8 +20,8 @@ draft: <false/true>
 More information:
 
 - title: Full title of the talk in utf-8
-- speaker: The speaker filename as in the ```content/speaker``` folder
-- room: The room filename as in the ```content/room``` folder
+- speaker: The speaker filename as in the ```content/<eventcode>/speaker``` folder
+- room: The room filename as in the ```content/<eventcode>/room``` folder
 - eventtype: The type of event this is from the list
   - talk
   - keynote
@@ -40,5 +40,5 @@ The rest of the page is the abstract of the event in Markdown.
 Please keep account with the following notes :
 
 - Currently we do not support multiple speakers, so you need to create a combined speaker page.
-- Timeslots are aligned on a 5 minute bases, so you need to chose a timing ending on a multiple of that.
+- Timeslots are aligned as per the timeslot file, so you need to chose a timing ending on a multiple of that.
 

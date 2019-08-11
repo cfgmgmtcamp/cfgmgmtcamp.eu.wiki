@@ -17,48 +17,58 @@ The Makefile build and serves the website.
 - ```make serve``` : builds the website and serves it locally usally on port 1313
 - ```make draft``` : builds the website including any draft, archived or future posts
 
+## Event ##
+
+HugoCMS has the concept op languages, and we use this for each event, an event is defined as a HugoCMS language.
 
 ## Structure ##
 
 ```bash
 ├── assets
 │   └── images
-│       └── speakers
+│       ├── speakers
 │       └── sponsors
-├── config.toml
+├── config
+│   ├── _default
+│   ├── development
+│   └── production
 ├── content
-│   ├── fringes
-│   ├── posts
-│   ├── room
-│   ├── schedule
-│   │   ├── monday
-│   │   ├── tuesday
-│   │   └── wednesday
-│   ├── speaker
-│   └── sponsors
+│   ├── <eventcode>
+│   │   ├── fringes
+│   │   ├── ghent
+│   │   ├── past
+│   │   ├── posts
+│   │   ├── room
+│   │   ├── schedule
+│   │   ├── speaker
+│   │   └── sponsors
 ├── data
-│   ├── days.yaml
-│   ├── sponsorlevels.yaml
-│   └── timeslots.yaml
-├── Makefile
-├── public
-├── README.md
-├── resources
+│   ├── <eventcode>
+│   │   └── timeslots
 ├── static
+│   ├── archive
+│   │   ├── 2014
+│   │   ├── 2015
+│   │   ├── berlin-2016
+│   │   ├── gent-2016
+│   │   ├── gent-2017
+│   │   ├── gent-2018
+│   │   └── pdx-2017
 │   ├── files
-│   │   └── sponsordoc.pdf
 │   ├── images
-│   │   ├── campus.png
-│   │   ├── logo.png
-│   │   ├── logo_top.png
-│   │   └── socialeventmap.png
+│   ├── schedule
 │   └── speakers
 └── themes
     └── cfgmgmtcamp
+        ├── archetypes
+        ├── assets
+        ├── layouts
+        └── static
 ```
 For the purpose of creating content the ```content/``` folder is the most important.  
+The ```eventcode``` is the name of the city followed directly by the year.  
 
-The structure shows the following different content types:
+The structure shows the following different content types for each event :
 
 - fringes : this contains the fringe event pages
 - posts : this contains the blog posts of the website

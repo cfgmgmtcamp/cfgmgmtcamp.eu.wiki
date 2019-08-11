@@ -1,6 +1,6 @@
 ## Speaker ##
 
-We use the ```content/speaker/``` folder to create speaker pages.
+We use the ```content/<eventcode>/speaker/``` folder to create speaker pages.
 
 The page has the following metadata
 ```
@@ -30,6 +30,4 @@ The rest of the page is the biography of the speaker in Markdown.
 ### Additional Notes ###
 
 Please keep account with the following notes :
-
-- Currenty we only support speaker's images from a URL and these images will get rescaled to YxY square size.
 

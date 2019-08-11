@@ -1,6 +1,6 @@
 ## Sponsor ##
 
-We use the ```content/sponsor``` folder to create sponsor listings
+We use the ```content/<eventcode>/sponsor``` folder to create sponsor listings
 
 The page has the following metadata
 ```

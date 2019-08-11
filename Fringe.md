@@ -1,6 +1,6 @@
 ## Fringe ###
 
-We use the ```content/fringe/``` folder to create fringe event pages.
+We use the ```content/<eventcode>/fringe/``` folder to create fringe event pages.
 
 The page has the following metadata
 ```
